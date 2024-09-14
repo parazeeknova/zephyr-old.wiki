@@ -1,5 +1,8 @@
 # Zephyr: Architecture
 
+> [!IMPORTANT]
+> The technology listed below could vary based on community input and needs.
+
 ## 1. Project Overview
 
 Zephyr (Blog Accelerator) is a next-generation platform for content creators and researchers, featuring AI-powered content summarization, dynamic profiles, collaborative editing, and advanced search and recommendation systems.
